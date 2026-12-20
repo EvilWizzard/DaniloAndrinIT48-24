@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /private/
 
-Sitemap: https://daniloandrinIT48-24.github.io/sitemap.xml
+Sitemap: https://evilwizzard.github.io/DaniloAndrinIT48-24/sitemap.xml
